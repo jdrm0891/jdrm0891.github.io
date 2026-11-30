@@ -44,11 +44,11 @@ Ingeniero de Sistemas, con +9 años de experiencia, especializado en Ingeniería
 ## Experiencia
 
 * Más de 9 años en tecnología y operaciones.
-* Liderazgo de equipos de hasta 18 colaboradores.
 * Arquitectura y desarrollo de pipelines ETL/ELT, asegurando la ingesta, transformación y disponibilidad de datos a escala.
 * Automatización de flujos de datos y orquestación de procesos críticos para garantizar la calidad e integridad de la información.
 * Modelado de datos y Data Warehousing (esquemas dimensionales/analíticos) para habilitar soluciones de Business Intelligence y analítica avanzada.
 * Optimización de procesos operativos mediante la integración de fuentes de datos y el despliegue de métricas en tiempo real.
+* Liderazgo de equipos de hasta 18 colaboradores.
 
 ---
 ## Proyectos actuales
