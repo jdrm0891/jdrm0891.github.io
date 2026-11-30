@@ -54,6 +54,7 @@ Ingeniero de Sistemas, con +9 años de experiencia, especializado en Ingeniería
 ## Proyectos actuales
 
 https://github.com/jdrm0891/kooll-data-platform
+
 ---
 
 ## Actualmente aprendiendo
